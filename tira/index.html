@@ -3,8 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TIRA — Manifiesto</title>
+<title>TIRA — Videojuegos en una sola dimensión</title>
 <meta name="description" content="TIRA: videojuegos en una sola dimensión. Una línea de luz, sonido escrito en código y partidas cortas cara a cara.">
+<link rel="canonical" href="https://pontura.github.io/tira/">
+<link rel="alternate" hreflang="es" href="https://pontura.github.io/tira/">
+<link rel="alternate" hreflang="en" href="https://pontura.github.io/tira/en/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TIRA">
+<meta property="og:url" content="https://pontura.github.io/tira/">
+<meta property="og:title" content="TIRA — Videojuegos en una sola dimensión">
+<meta property="og:description" content="Una consola sin pantalla: una línea de luz, sonido escrito en código y partidas cortas cara a cara.">
+<meta property="og:image" content="https://pontura.github.io/tira/images/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="La consola TIRA: un mueble negro con una luz roja y una azul.">
+<meta property="og:locale" content="es_AR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
 <style>
   :root {
     --bg: #050505;
@@ -239,14 +254,14 @@
   /* ── Materia ─────────────────────────────────────────────────────── */
   .specs {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 1px;
-    background: var(--faint);
-    border: 1px solid var(--faint);
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    border-top: 1px solid var(--faint);
+    border-left: 1px solid var(--faint);
   }
   .specs div {
-    background: var(--bg);
     padding: 28px 24px;
+    border-right: 1px solid var(--faint);
+    border-bottom: 1px solid var(--faint);
   }
   .specs dt {
     font-family: var(--mono);
@@ -311,6 +326,87 @@
     align-items: start;
   }
 
+  /* ── Selector de idioma ──────────────────────────────────────────── */
+  .hero header .right { display: flex; gap: 24px; }
+  .lang a { text-decoration: none; color: var(--dim); }
+  .lang a[aria-current="page"] { color: var(--fg); }
+  .lang a:hover, .lang a:focus-visible { color: var(--fg); }
+
+  /* ── Dónde se jugó ───────────────────────────────────────────────── */
+  .places {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .places li {
+    display: grid;
+    grid-template-columns: minmax(140px, 260px) 1fr auto;
+    gap: 8px 24px;
+    padding: 20px 0;
+    border-top: 1px solid var(--faint);
+    font-size: clamp(17px, 1.6vw, 20px);
+  }
+  .places .city { color: #c8c8c8; }
+  .places .year { font-family: var(--mono); font-size: 14px; color: var(--dim); }
+  .place-photos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-top: 64px;
+  }
+  .place-photos img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 9 / 16;
+    object-fit: cover;
+    background: #000;
+  }
+  .place-photos figcaption {
+    margin-top: 12px;
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--dim);
+  }
+
+  /* ── Lista de espera ─────────────────────────────────────────────── */
+  .waitlist form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 40px;
+    max-width: 62ch;
+  }
+  .waitlist input[type="email"] {
+    flex: 1 1 260px;
+    padding: 14px 16px;
+    background: transparent;
+    border: 1px solid var(--faint);
+    color: var(--fg);
+    font: 16px var(--mono);
+  }
+  .waitlist input[type="email"]:focus { outline: none; border-color: var(--fg); }
+  .waitlist button {
+    padding: 14px 24px;
+    background: var(--fg);
+    color: var(--bg);
+    border: 0;
+    font: 12px var(--mono);
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    cursor: pointer;
+  }
+  .waitlist button:hover, .waitlist button:focus-visible { background: #fff; }
+
+  @media (max-width: 640px) {
+    .places li { grid-template-columns: 1fr auto; }
+    .places .city { grid-column: 1; }
+    .places .year { grid-column: 2; grid-row: 1; }
+    .place-photos { grid-template-columns: repeat(2, 1fr); margin-top: 40px; }
+  }
+
   @media (max-width: 640px) {
     section { padding: 80px 16px; }
     .theses li { grid-template-columns: 1fr; }
@@ -326,7 +422,10 @@
 <div class="hero">
   <header>
     <span>TIRA</span>
-    <span>Manifiesto</span>
+    <span class="right">
+      <span>Manifiesto</span>
+      <nav class="lang" aria-label="Idioma"><a href="./" aria-current="page" lang="es">ES</a> / <a href="en/" hreflang="en" lang="en">EN</a></nav>
+    </span>
   </header>
 
   <div class="title">
@@ -423,6 +522,23 @@
   </div>
 </section>
 
+<section id="donde" aria-labelledby="donde-label">
+  <p class="label" id="donde-label">Dónde se jugó</p>
+  <ul class="places">
+    <li><span>C.C. Konex</span><span class="city">Buenos Aires</span><span class="year">2026</span></li>
+    <li><span>Galería Femur</span><span class="city">Buenos Aires</span><span class="year">2026</span></li>
+    <li><span>Club 404</span><span class="city">Buenos Aires</span><span class="year">2026</span></li>
+    <li><span>BitBang Fest</span><span class="city">Buenos Aires</span><span class="year">2025</span></li>
+    <li><span>Versión portátil</span><span class="city">Barcelona</span><span class="year">2025</span></li>
+  </ul>
+  <div class="place-photos">
+    <figure><img src="images/lugares/club-404.jpg" alt="La tira de luz vertical en Club 404." loading="lazy" width="600" height="1067"><figcaption>Club 404</figcaption></figure>
+    <figure><img src="images/lugares/bitbang-fest.jpg" alt="Dos tiras de luz colgadas en la oscuridad, en BitBang Fest." loading="lazy" width="600" height="1067"><figcaption>BitBang Fest</figcaption></figure>
+    <figure><img src="images/lugares/tech-week.jpg" alt="La tira de luz en la exhibición de Tech Week." loading="lazy" width="600" height="1067"><figcaption>Tech Week</figcaption></figure>
+    <figure><img src="images/lugares/tacheles.jpg" alt="Una persona juega frente a la tira de luz, en Tacheles." loading="lazy" width="600" height="1067"><figcaption>Tacheles</figcaption></figure>
+  </div>
+</section>
+
 <section id="juegos" aria-labelledby="juegos-label">
   <p class="label" id="juegos-label">Los juegos</p>
   <ul class="games">
@@ -474,12 +590,28 @@
   </dl>
 </section>
 
+<section id="lista" class="waitlist" aria-labelledby="lista-label">
+  <p class="label" id="lista-label">Lista de espera</p>
+  <div class="prose">
+    <p>TIRA se está preparando para viajar y, quizás, para ser un kit. Dejá tu mail y te avisamos.</p>
+  </div>
+  <!-- BUTTONDOWN_USER: reemplazar por el usuario de Buttondown -->
+  <form action="https://buttondown.com/api/emails/embed-subscribe/BUTTONDOWN_USER" method="post" target="_blank">
+    <label for="lista-email" class="label" style="position:absolute;left:-9999px">Tu mail</label>
+    <input type="email" name="email" id="lista-email" placeholder="tu@mail.com" required autocomplete="email">
+    <input type="hidden" name="tag" value="web-es">
+    <button type="submit">Avisame</button>
+  </form>
+</section>
+
 <footer>
   <span>TIRA</span>
   <nav class="contact" aria-label="Contacto">
     <a href="mailto:pontura@gmail.com">pontura@gmail.com</a>
+    <a href="https://www.instagram.com/tira.ledgames/" target="_blank" rel="noopener">instagram @tira.ledgames</a>
     <a href="https://github.com/pontura" target="_blank" rel="noopener">github.com/pontura</a>
     <a href="https://www.linkedin.com/in/agust%C3%ADn-pontura-3308b745/" target="_blank" rel="noopener">linkedin</a>
+    <a href="press/">kit de prensa</a>
   </nav>
   <span>Una línea. Dos jugadores. Nada más.</span>
 </footer>
