@@ -1,12 +1,12 @@
 [
   {
     "title": "Agustín Pontura",
-	"description": "Soy desarrollador y artista tecnológico argentino, enfocado en explorar nuevas formas de experiencia interactiva. Mi práctica se ubica en el cruce entre el videojuego, el arte electrónico y el diseño experimental, con un interés particular en reducir la interfaz a su mínima expresión. En mis trabajos más recientes investigo el uso de tiras de LEDs direccionables como soporte para videojuegos, proponiendo sistemas de representación extremadamente minimalistas que desafían las convenciones visuales tradicionales. A través de microcontroladores y hardware accesible, desarrollo dispositivos lúdicos que priorizan la inmediatez, la materialidad y la interacción física.",
+	"description": "Soy desarrollador argentino y hace más de 15 años me dedico al desarrollo integral de videojuegos y experiencias interactivas. Hoy la inteligencia artificial está en el centro de mi trabajo: la uso a diario para programar y la integro en proyectos con APIs de OpenAI, ElevenLabs y Replicate, como Necromatic o la instalación Profissões do Futuro para el Museo Catavento de São Paulo. Mi herramienta principal es Unity, que combino con microcontroladores, tiras de LEDs, VR / AR y sensores. Trabajo de forma independiente y como parte de Yaguar, donde hacemos juegos educativos y productos tecnológicos. Desde 2010 hago juegos arcade con Tumbagames y con el Colectivo Arcade, software y hardware incluidos. Durante 5 años fui docente de programación en la Universidad Maimónides.",
 	"links":
 	[
 		{
 			"url_text": "Descargar CV",
-			"url": "/pontura_cv.pdf"
+			"url": "/Agustin_Pontura_CV_Unity_Tech_Lead.pdf"
 		}
 	]
   },
