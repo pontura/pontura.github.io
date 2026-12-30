@@ -1,5 +1,12 @@
 [
     {
+        "name": "Profissões do Futuro",
+        "youtube_id": "EQiWJvw_QFo",
+        "client": "Museo Catavento (São Paulo)",
+        "description": "Instalación para el Museo Catavento de São Paulo: el visitante elige perfiles vocacionales y la IA (OpenAI), guiada por un sistema de prompts basado en textos de referencia, inventa una profesión del futuro a su medida.",
+        "tags": "home exhibition"
+    },
+    {
         "name": "Inventar Pakapaka",
         "youtube_id": "Vs_wEMhh1O4",
         "description": "Juguete para crear pequeñas obras animadas a partir de figuras geométricas básicas. Las creaciones se comparten como GIFs animados en redes sociales.<br><ul><li>Ganador del premio Mejor App para Niñes en comKids 2022.</li><li>Finalista del Japan Prize 2022, categoría digital.</li></ul>",
@@ -137,7 +144,7 @@
         "youtube_id": "EOX3PXFYaWw",
         "description": "Es un stand muy simple que le saca una foto a cada visitante, la procesa una IA según un prompt específico con un modelo de <i>Replicate</i> y genera una imagen nueva que termina siendo impresa y regalada como souvenir. Lo hicimos con Yaguar, en sociedad con Plan, para EPSON.",
         "client": "EPSON",
-        "tags": "home exhibition"
+        "tags": "home exhibition ai"
     },
     {
         "name": "Mundo Gaturro",

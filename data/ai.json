@@ -1,0 +1,24 @@
+[
+	{
+		"title": "AI Engineering",
+		"description": "Hoy la inteligencia artificial está en el centro de mi trabajo. La uso todos los días como herramienta de programación y la integro en productos reales: conecto modelos de lenguaje, voz e imagen (<b>OpenAI</b>, <b>ElevenLabs</b>, <b>Replicate</b>, entre otros) con backends en la nube, apps y hardware propio.<br><br>Más que la IA como truco, me interesa como material de diseño: sistemas que generan contenido vivo, que cambia todos los días y que llega a las personas a través de objetos y experiencias físicas."
+	},
+	{
+		"title": "Necromatic: AI Oui Ja (2026)",
+		"description": "<b>Un gadget electrónico que recibe mensajes del más allá.</b><br><br>Necromatic es un cruce entre una ouija y el I Ching. Un pequeño ataúd amarillo con pantalla y un botón rojo que, de vez en cuando, suena: alguien te está escribiendo desde el otro lado.<br><br>Los mensajes llegan de distintas personalidades estereotípicas argentinas, inspiradas en figuras reales, que leen las noticias del día y dan su mirada (ácida, delirante, a veces sabia) sobre el mundo actual. Cada personaje es un “RIP” que se suma al dispositivo como si fuera un cartucho: cuantos más tenés, más actividad paranormal.<br><br>Todo el contenido (textos, voces y arte) está generado con IA.",
+		"image": "images/works/necromatic.jpg"
+	},
+	{
+		"title": "Cómo funciona",
+		"description": "<ul><li><b>Noticias en vivo:</b> un backend en Firebase Cloud Functions (Node.js) lee feeds RSS actuales y los filtra por palabras clave según cada personaje.</li><li><b>Personalidad:</b> cada RIP tiene sus propios prompts, con variables dinámicas, que definen su voz, sus obsesiones y su forma de ver el mundo.</li><li><b>Texto:</b> un modelo de OpenAI (GPT-4o-mini) escribe la opinión del personaje sobre la noticia.</li><li><b>Voz:</b> ElevenLabs la convierte en audio con la voz del personaje, y el servidor la mezcla con música usando ffmpeg.</li><li><b>Hardware:</b> un ESP32 con pantalla OLED, botón y parlante consulta al servidor. Cuando hay un mensaje nuevo suena un ringtone; al apretar el botón aparece la cara del personaje y se escucha el mensaje.</li><li><b>Plataforma:</b> panel de administración web (PWA) para crear personajes, editar prompts y feeds, y notificaciones push.</li></ul>"
+	},
+	{
+		"title": "Profissões do Futuro: Museo Catavento (São Paulo)",
+		"description": "<b>Una instalación que inventa profesiones que todavía no existen.</b><br><br>Desarrollé esta instalación interactiva para el Museo Catavento de São Paulo. Cada visitante elige distintos perfiles vocacionales y, a partir de esa combinación, la IA inventa una posible profesión del futuro hecha a su medida.<br><br>Detrás hay un sistema complejo de prompts sobre modelos de OpenAI, alimentado con textos de referencia cargados para el proyecto, que guía a la IA para que cada profesión sea original, verosímil y coherente con la vocación elegida. El resultado es una herramienta lúdica e inspiradora para pensar el futuro del trabajo.",
+		"video": "EQiWJvw_QFo"
+	},
+	{
+		"title": "Otros proyectos con IA",
+		"description": "Stands y activaciones con IA generativa, como un stand para EPSON que transforma la foto de cada visitante con un modelo de Replicate y la imprime como souvenir. Más abajo, los videos."
+	}
+]
